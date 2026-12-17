@@ -1,2 +1,8 @@
-# sorkh-prototype-48f40388
-تست — built with Sorkh.app
+# تست
+
+Built with Sorkh.app Make.
+
+```
+npm install
+npm run dev
+```
